@@ -31,7 +31,7 @@ tokio.workspace = true
 
 # Serialization
 async-stream = "0.3"
-bytes = "1.7"
+bytes = "1.11"
 futures-util = "0.3"
 reqwest = {version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"]}
 serde.workspace = true
